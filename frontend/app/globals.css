@@ -1,0 +1,161 @@
+/* Smooth Page Fade-In */
+*{
+  margin: 0;
+  padding: 0;
+}
+.fade-in {
+  animation: fadeIn 0.8s ease-in;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Slide Up Animation */
+.slide-up {
+  animation: slideUp 0.8s ease-out;
+}
+@keyframes slideUp {
+  from { transform: translateY(30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+/* Pop In */
+.pop-in {
+  animation: popIn 0.7s ease-out;
+}
+@keyframes popIn {
+  from { transform: scale(0.8); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* Button Bounce */
+.bounce:hover {
+  animation: bounce 0.4s ease;
+}
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* Base Layout */
+.wine-container {
+  padding: 35px;
+  background: linear-gradient(120deg, #f8eaea, #ffffff);
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 42px;
+  font-weight: bold;
+  color: #900000;
+  margin-bottom: 35px;
+}
+
+/* Glass Card Style */
+.glass-card {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(6px);
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 900px;
+  margin: auto;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* Slider Components */
+.slider-wrap {
+  margin-bottom: 25px;
+}
+
+.label-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+
+.value-badge {
+  background: #ffcccc;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+/* Slider */
+.input-slider {
+  width: 100%;
+}
+
+/* Predict Button */
+.predict-btn {
+  display: block;
+  margin: 25px auto;
+  padding: 14px 35px;
+  background: #b30000;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 12px;
+  font-size: 20px;
+  transition: 0.2s;
+}
+.predict-btn:hover {
+  background: #8b0000;
+  transform: scale(1.03);
+}
+
+/* Result Card */
+.result-card {
+  margin: 45px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 15px;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Prediction Status */
+.good {
+  color: green;
+  font-weight: bold;
+}
+.bad {
+  color: red;
+  font-weight: bold;
+}
+
+/* Circular Meter */
+.circle {
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  margin: 20px auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 1s ease;
+}
+
+.inner-circle {
+  width: 120px;
+  height: 120px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+/* Probability Box */
+.prob-box {
+  margin-top: 20px;
+  font-size: 18px;
+}
